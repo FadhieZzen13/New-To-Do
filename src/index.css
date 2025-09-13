@@ -4,67 +4,197 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Programmer To-Do List Design System */
+/* Programmer To-Do List Design System with Multiple Themes */
 
 @layer base {
   :root {
-    /* Dark programmer theme */
+    /* Default Dark Theme */
     --background: 240 10% 8%;
     --foreground: 210 40% 98%;
-
     --card: 240 8% 12%;
     --card-foreground: 210 40% 95%;
-
     --popover: 240 8% 12%;
     --popover-foreground: 210 40% 95%;
-
     --primary: 200 100% 60%;
     --primary-foreground: 240 10% 8%;
-
     --secondary: 240 6% 18%;
     --secondary-foreground: 210 40% 90%;
-
     --muted: 240 6% 15%;
     --muted-foreground: 215 20% 65%;
-
     --accent: 280 100% 70%;
     --accent-foreground: 240 10% 8%;
-
     --destructive: 0 85% 60%;
     --destructive-foreground: 210 40% 98%;
-
     --success: 120 60% 55%;
     --success-foreground: 240 10% 8%;
-
     --warning: 45 100% 65%;
     --warning-foreground: 240 10% 8%;
-
     --border: 240 6% 20%;
     --input: 240 6% 15%;
     --ring: 200 100% 60%;
-
     --radius: 0.75rem;
-
-    /* Custom programmer colors */
-    --code-bg: 240 8% 10%;
-    --priority-high: 0 85% 60%;
-    --priority-medium: 45 100% 65%;
-    --priority-low: 120 60% 55%;
-    
-    /* Gradients */
     --gradient-primary: linear-gradient(135deg, hsl(200 100% 60%), hsl(280 100% 70%));
     --gradient-card: linear-gradient(145deg, hsl(240 8% 12%), hsl(240 6% 15%));
     --gradient-background: radial-gradient(ellipse at top, hsl(240 10% 12%) 0%, hsl(240 10% 8%) 100%);
-    
-    /* Animations */
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-    --transition-bounce: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-    
-    /* Shadows */
     --shadow-card: 0 4px 20px -2px hsl(240 10% 3% / 0.3);
     --shadow-hover: 0 8px 30px -4px hsl(200 100% 60% / 0.2);
+  }
 
-    --radius: 0.75rem;
+  /* Cyberpunk Theme */
+  [data-theme="cyberpunk"] {
+    --background: 300 20% 8%;
+    --foreground: 320 40% 98%;
+    --card: 300 15% 12%;
+    --card-foreground: 320 40% 95%;
+    --popover: 300 15% 12%;
+    --popover-foreground: 320 40% 95%;
+    --primary: 320 100% 70%;
+    --primary-foreground: 300 20% 8%;
+    --secondary: 300 10% 18%;
+    --secondary-foreground: 320 40% 90%;
+    --muted: 300 8% 15%;
+    --muted-foreground: 315 20% 65%;
+    --accent: 180 100% 60%;
+    --accent-foreground: 300 20% 8%;
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --success: 120 60% 55%;
+    --success-foreground: 300 20% 8%;
+    --warning: 45 100% 65%;
+    --warning-foreground: 300 20% 8%;
+    --border: 300 8% 20%;
+    --input: 300 8% 15%;
+    --ring: 320 100% 70%;
+    --gradient-primary: linear-gradient(135deg, hsl(320 100% 70%), hsl(180 100% 60%));
+    --gradient-card: linear-gradient(145deg, hsl(300 15% 12%), hsl(300 8% 15%));
+    --gradient-background: radial-gradient(ellipse at top, hsl(300 20% 12%) 0%, hsl(300 20% 8%) 100%);
+    --shadow-hover: 0 8px 30px -4px hsl(320 100% 70% / 0.2);
+  }
+
+  /* Matrix Theme */
+  [data-theme="matrix"] {
+    --background: 120 20% 6%;
+    --foreground: 120 60% 90%;
+    --card: 120 15% 10%;
+    --card-foreground: 120 60% 85%;
+    --popover: 120 15% 10%;
+    --popover-foreground: 120 60% 85%;
+    --primary: 120 100% 50%;
+    --primary-foreground: 120 20% 6%;
+    --secondary: 120 10% 15%;
+    --secondary-foreground: 120 60% 80%;
+    --muted: 120 8% 12%;
+    --muted-foreground: 120 30% 60%;
+    --accent: 150 100% 60%;
+    --accent-foreground: 120 20% 6%;
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --success: 120 60% 55%;
+    --success-foreground: 120 20% 6%;
+    --warning: 45 100% 65%;
+    --warning-foreground: 120 20% 6%;
+    --border: 120 8% 18%;
+    --input: 120 8% 12%;
+    --ring: 120 100% 50%;
+    --gradient-primary: linear-gradient(135deg, hsl(120 100% 50%), hsl(150 100% 60%));
+    --gradient-card: linear-gradient(145deg, hsl(120 15% 10%), hsl(120 8% 12%));
+    --gradient-background: radial-gradient(ellipse at top, hsl(120 20% 10%) 0%, hsl(120 20% 6%) 100%);
+    --shadow-hover: 0 8px 30px -4px hsl(120 100% 50% / 0.2);
+  }
+
+  /* Sunset Theme */
+  [data-theme="sunset"] {
+    --background: 20 25% 8%;
+    --foreground: 40 40% 98%;
+    --card: 20 20% 12%;
+    --card-foreground: 40 40% 95%;
+    --popover: 20 20% 12%;
+    --popover-foreground: 40 40% 95%;
+    --primary: 25 100% 60%;
+    --primary-foreground: 20 25% 8%;
+    --secondary: 20 15% 18%;
+    --secondary-foreground: 40 40% 90%;
+    --muted: 20 10% 15%;
+    --muted-foreground: 30 20% 65%;
+    --accent: 340 100% 70%;
+    --accent-foreground: 20 25% 8%;
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --success: 120 60% 55%;
+    --success-foreground: 20 25% 8%;
+    --warning: 45 100% 65%;
+    --warning-foreground: 20 25% 8%;
+    --border: 20 10% 20%;
+    --input: 20 10% 15%;
+    --ring: 25 100% 60%;
+    --gradient-primary: linear-gradient(135deg, hsl(25 100% 60%), hsl(340 100% 70%));
+    --gradient-card: linear-gradient(145deg, hsl(20 20% 12%), hsl(20 10% 15%));
+    --gradient-background: radial-gradient(ellipse at top, hsl(20 25% 12%) 0%, hsl(20 25% 8%) 100%);
+    --shadow-hover: 0 8px 30px -4px hsl(25 100% 60% / 0.2);
+  }
+
+  /* Ocean Theme */
+  [data-theme="ocean"] {
+    --background: 210 30% 8%;
+    --foreground: 200 40% 98%;
+    --card: 210 25% 12%;
+    --card-foreground: 200 40% 95%;
+    --popover: 210 25% 12%;
+    --popover-foreground: 200 40% 95%;
+    --primary: 200 100% 60%;
+    --primary-foreground: 210 30% 8%;
+    --secondary: 210 20% 18%;
+    --secondary-foreground: 200 40% 90%;
+    --muted: 210 15% 15%;
+    --muted-foreground: 205 20% 65%;
+    --accent: 180 100% 60%;
+    --accent-foreground: 210 30% 8%;
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --success: 160 60% 55%;
+    --success-foreground: 210 30% 8%;
+    --warning: 45 100% 65%;
+    --warning-foreground: 210 30% 8%;
+    --border: 210 15% 20%;
+    --input: 210 15% 15%;
+    --ring: 200 100% 60%;
+    --gradient-primary: linear-gradient(135deg, hsl(200 100% 60%), hsl(180 100% 60%));
+    --gradient-card: linear-gradient(145deg, hsl(210 25% 12%), hsl(210 15% 15%));
+    --gradient-background: radial-gradient(ellipse at top, hsl(210 30% 12%) 0%, hsl(210 30% 8%) 100%);
+    --shadow-hover: 0 8px 30px -4px hsl(200 100% 60% / 0.2);
+  }
+
+  /* Dracula Theme */
+  [data-theme="dracula"] {
+    --background: 270 20% 8%;
+    --foreground: 290 40% 98%;
+    --card: 270 15% 12%;
+    --card-foreground: 290 40% 95%;
+    --popover: 270 15% 12%;
+    --popover-foreground: 290 40% 95%;
+    --primary: 290 100% 70%;
+    --primary-foreground: 270 20% 8%;
+    --secondary: 270 10% 18%;
+    --secondary-foreground: 290 40% 90%;
+    --muted: 270 8% 15%;
+    --muted-foreground: 280 20% 65%;
+    --accent: 330 100% 70%;
+    --accent-foreground: 270 20% 8%;
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --success: 120 60% 55%;
+    --success-foreground: 270 20% 8%;
+    --warning: 45 100% 65%;
+    --warning-foreground: 270 20% 8%;
+    --border: 270 8% 20%;
+    --input: 270 8% 15%;
+    --ring: 290 100% 70%;
+    --gradient-primary: linear-gradient(135deg, hsl(290 100% 70%), hsl(330 100% 70%));
+    --gradient-card: linear-gradient(145deg, hsl(270 15% 12%), hsl(270 8% 15%));
+    --gradient-background: radial-gradient(ellipse at top, hsl(270 20% 12%) 0%, hsl(270 20% 8%) 100%);
+    --shadow-hover: 0 8px 30px -4px hsl(290 100% 70% / 0.2);
+  }
 
     --sidebar-background: 0 0% 98%;
 
